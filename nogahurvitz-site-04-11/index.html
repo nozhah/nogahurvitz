@@ -65,6 +65,8 @@ header nav a{padding:5px 13px !important;font-size:15px !important}
 @media (prefers-reduced-motion: reduce){.btn-soft{transition:none}}
 .soft-pink:hover,.soft-pink:focus-visible{background:#2E5BC4 !important;color:#FFFFFF !important}
 #automations{scroll-margin-top:77px}
+.m-seam{position:relative;height:0;z-index:2}.m-seam::before{content:"";position:absolute;left:0;top:0;width:min(calc(50% - 128px), 640px);aspect-ratio:480/104;transform:translateY(-52%);background:url(assets/paper-people.svg) no-repeat right center/100% 100%}
+@media (max-width: 900px){.m-seam::before{width:min(62vw, 300px);aspect-ratio:auto;height:calc(min(62vw, 300px) * 104 / 320);background-size:auto 100%;background-position:right center}}
 @media (max-width: 600px){.fab-anim{transition:transform .45s ease,background-color .15s ease,color .15s ease}}
 @media (prefers-reduced-motion: reduce){.fab-anim{transition:none}}
 </style>
@@ -104,6 +106,7 @@ header nav a{padding:5px 13px !important;font-size:15px !important}
 </div>
 </section>
 
+<div class="m-seam" aria-hidden="true"></div>
 <section id="automations" style="background: #2F7D47">
 <div style="max-width: 1120px; margin: 0 auto; padding: 72px 24px; display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch">
 <div class="m-card" style="flex: 1 1 420px; min-width: 0; background: #FFFFFF; border-radius: 24px; padding: 40px">
